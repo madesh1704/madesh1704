@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Projects and interests">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04142e"/><stop offset=".55" stop-color="#072a5e"/><stop offset="1" stop-color="#0b4f9c"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#38bdf8" stroke-opacity=".14"/></pattern>
+</defs><rect width="1200" height="430" rx="24" fill="url(#g)"/><rect width="1200" height="430" rx="24" fill="url(#grid)"/><rect x="2" y="2" width="1196" height="426" rx="22" fill="none" stroke="#38bdf8" stroke-opacity=".55" stroke-width="2"/>
+<text x="60" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800" fill="#fff">PROJECTS &amp; INTERESTS</text>
+<text x="64" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#bae6fd">What I am building, designing and learning</text><g><rect x="60" y="165" width="250" height="215" rx="18" fill="#071f45" stroke="#38bdf8" stroke-opacity=".65"/>
+<rect x="84" y="190" width="58" height="58" rx="12" fill="#0284c7"/><text x="113" y="230" text-anchor="middle" font-family="Segoe UI, Arial" font-size="30" fill="#fff">🏗</text>
+<text x="84" y="292" font-family="Segoe UI, Arial" font-size="25" font-weight="800" fill="#fff">STRUCTURAL</text>
+<text x="84" y="322" font-family="Segoe UI, Arial" font-size="25" font-weight="800" fill="#38bdf8">MODELS</text>
+<text x="84" y="350" font-family="Segoe UI, Arial" font-size="17" fill="#bfdbfe">RCC frames, beams, columns</text>
+<text x="84" y="372" font-family="Segoe UI, Arial" font-size="17" fill="#bfdbfe">and building models</text></g><g><rect x="335" y="165" width="250" height="215" rx="18" fill="#071f45" stroke="#38bdf8" stroke-opacity=".65"/>
+<rect x="359" y="190" width="58" height="58" rx="12" fill="#0284c7"/><text x="388" y="230" text-anchor="middle" font-family="Segoe UI, Arial" font-size="30" fill="#fff">🏗</text>
+<text x="359" y="292" font-family="Segoe UI, Arial" font-size="25" font-weight="800" fill="#fff">STRUCTURAL</text>
+<text x="359" y="322" font-family="Segoe UI, Arial" font-size="25" font-weight="800" fill="#38bdf8">DESIGN</text>
+<text x="359" y="350" font-family="Segoe UI, Arial" font-size="17" fill="#bfdbfe">Analysis and design with</text>
+<text x="359" y="372" font-family="Segoe UI, Arial" font-size="17" fill="#bfdbfe">ETABS, SAP2000 and more</text></g><g><rect x="610" y="165" width="250" height="215" rx="18" fill="#071f45" stroke="#38bdf8" stroke-opacity=".65"/>
+<rect x="634" y="190" width="58" height="58" rx="12" fill="#0284c7"/><text x="663" y="230" text-anchor="middle" font-family="Segoe UI, Arial" font-size="30" fill="#fff">🏗</text>
+<text x="634" y="292" font-family="Segoe UI, Arial" font-size="25" font-weight="800" fill="#fff">CIVIL SITE</text>
+<text x="634" y="322" font-family="Segoe UI, Arial" font-size="25" font-weight="800" fill="#38bdf8">LEARNING</text>
+<text x="634" y="350" font-family="Segoe UI, Arial" font-size="17" fill="#bfdbfe">Site practices, drawings</text>
+<text x="634" y="372" font-family="Segoe UI, Arial" font-size="17" fill="#bfdbfe">and construction basics</text></g><g><rect x="885" y="165" width="250" height="215" rx="18" fill="#071f45" stroke="#38bdf8" stroke-opacity=".65"/>
+<rect x="909" y="190" width="58" height="58" rx="12" fill="#0284c7"/><text x="938" y="230" text-anchor="middle" font-family="Segoe UI, Arial" font-size="30" fill="#fff">🏗</text>
+<text x="909" y="292" font-family="Segoe UI, Arial" font-size="25" font-weight="800" fill="#fff">COMING</text>
+<text x="909" y="322" font-family="Segoe UI, Arial" font-size="25" font-weight="800" fill="#38bdf8">SOON</text>
+<text x="909" y="350" font-family="Segoe UI, Arial" font-size="17" fill="#bfdbfe">New civil engineering</text>
+<text x="909" y="372" font-family="Segoe UI, Arial" font-size="17" fill="#bfdbfe">projects and models</text></g></svg>
