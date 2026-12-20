@@ -4,9 +4,9 @@
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=dabi1748&style=for-the-badge&color=0284c7" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/dabi1748?style=for-the-badge&color=0284c7" alt="Followers" />
-<img src="https://img.shields.io/github/stars/dabi1748?style=for-the-badge&color=0284c7" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=madesh1704&style=for-the-badge&color=0284c7" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/madesh1704?style=for-the-badge&color=0284c7" alt="Followers" />
+<img src="https://img.shields.io/github/stars/madesh1704?style=for-the-badge&color=0284c7" alt="Stars" />
 
 </div>
 
@@ -24,7 +24,7 @@
 
 <div align="center">
 
-<img src="https://pacman.abozanona.me?username=dabi1748" width="100%" alt="Contribution graph" />
+<img src="https://pacman.abozanona.me?username=madesh1704" width="100%" alt="Contribution graph" />
 
 </div>
 
@@ -70,7 +70,7 @@
 
 <div align="center">
 
-<a href="https://github.com/dabi1748"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/madesh1704"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/madesh-madesh-a359a2425"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://discord.com/users/1567728447524966490"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 <a href="mailto:mm5640439@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
