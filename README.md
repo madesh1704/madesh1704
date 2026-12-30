@@ -79,4 +79,4 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="assets/footer.svg" width="100%" alt="Tamil Nadu, India — Designing structures that stand strong." />
+<img src="assets/footer.svg" width="100%" alt="Madurai, Tamil Nadu, India — Designing structures that stand strong." />
